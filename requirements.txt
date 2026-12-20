@@ -1,0 +1,17 @@
+# Kaggle'ın varsayılan ortamında çoğu hazır gelir; eksikler notebook içinde !pip ile kurulur.
+pandas
+numpy
+scikit-learn
+matplotlib
+scipy
+torch
+transformers
+sentence-transformers
+bertopic
+umap-learn
+hdbscan
+gensim
+langdetect
+snowballstemmer
+google-play-scraper
+plotly

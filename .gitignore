@@ -1,0 +1,17 @@
+# Ham ve temizlenmiş yorum verisi gizlilik nedeniyle paylaşılmaz
+*.parquet
+raw_data*.csv
+clean_data*.csv
+predictions*.csv
+manuel_kontrol*.csv
+hata_analizi*.csv
+dogrulama_seti*.csv
+konu_ozetleri*.txt
+birlesik_veri.csv
+doc_topics.csv
+embeddings.npy
+best_model/
+bertopic_model/
+bert_cikti/
+.ipynb_checkpoints/
+__pycache__/

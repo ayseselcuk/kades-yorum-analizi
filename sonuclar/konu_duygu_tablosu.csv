@@ -1,0 +1,21 @@
+﻿konu_id,konu,tema,yorum,olumsuz_orani,ci_alt,ci_ust,ortalama_yildiz,net_duygu,faydali_oy_toplam
+2,Kimlik bilgileri doğrulanamıyor,Kayıt ve erişim engelleri,351,0.9516,0.9238,0.9695,1.7493,-0.9031,1476
+19,Yabancı uyruklular kayıt olamıyor,Kayıt ve erişim engelleri,28,0.8571,0.6851,0.943,2.3571,-0.7143,34
+18,Kürtçe dil seçeneği talebi,Kapsam ve erişilebilirlik,35,0.8,0.6411,0.8996,1.9429,-0.6,983
+15,Genel hata mesajları,Kayıt ve erişim engelleri,44,0.75,0.6056,0.8543,2.5455,-0.5,50
+6,Kayıt ve giriş yapılamıyor,Kayıt ve erişim engelleri,176,0.7159,0.6452,0.7774,2.5398,-0.4318,291
+1,SMS doğrulama kodu gelmiyor,Kayıt ve erişim engelleri,548,0.6825,0.6424,0.7201,2.688,-0.365,2038
+7,İnternet sorunu ve internetsiz çalışma talebi,Kayıt ve erişim engelleri,156,0.4808,0.4038,0.5587,3.3077,0.0385,4438
+5,Hızlı polis müdahalesi deneyimi,Olumlu deneyim ve destek,190,0.3579,0.2932,0.4283,3.6632,0.2842,6091
+0,Kapsam: sadece kadınlar ve aile içi şiddet,Kapsam ve erişilebilirlik,771,0.3411,0.3085,0.3753,3.6991,0.3178,18043
+10,İstanbul Sözleşmesi gündemi,Toplumsal bağlam,99,0.2727,0.1947,0.3677,3.9899,0.4545,2909
+11,18 yaş altı kullanamıyor,Kapsam ve erişilebilirlik,92,0.2717,0.1914,0.3704,3.8587,0.4565,1898
+12,Acil anda kullanım zorluğu,Kapsam ve erişilebilirlik,88,0.25,0.1713,0.3496,3.8409,0.5,8699
+16,Verilen yıldızın gerekçesi,Toplumsal bağlam,41,0.1707,0.0853,0.3126,4.439,0.6585,194
+4,Dua ve 'Allah razı olsun',Olumlu deneyim ve destek,227,0.1013,0.0685,0.1474,4.4802,0.7974,450
+8,Uygulamaya ihtiyaç duyulmasına tepki,Toplumsal bağlam,111,0.0991,0.0562,0.1688,4.5045,0.8018,3539
+17,Türkçe karaktersiz övgüler,Olumlu deneyim ve destek,37,0.0811,0.028,0.213,4.6757,0.8378,161
+14,Kendimi güvende hissediyorum,Olumlu deneyim ve destek,55,0.0545,0.0187,0.1485,4.8,0.8909,70
+9,Umarım kullanmak zorunda kalmam,Toplumsal bağlam,103,0.0485,0.0209,0.1086,4.7184,0.9029,1244
+3,Genel övgü: güzel ve faydalı,Olumlu deneyim ve destek,247,0.0162,0.0063,0.0409,4.8097,0.9676,211
+13,Teşekkür,Olumlu deneyim ve destek,88,0.0,0.0,0.0418,4.8977,1.0,436
