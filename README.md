@@ -9,7 +9,7 @@ KADES (Kadın Acil Destek Uygulaması), Emniyet Genel Müdürlüğü'nün şidde
 ## TL;DR: Üç bulgu
 1. **Olumsuz yorumların üçte ikisi (%66) acil durum anıyla değil, uygulamaya kayıt olamamakla ilgili.** "Kimlik bilgileri doğrulanamıyor" konusundaki yorumların %95'i, "SMS doğrulama kodu gelmiyor" konusundakilerin %68'i olumsuz.
 2. **Bazı gruplar daha kayıt aşamasında dışarıda kalıyor.** Yabancı uyruklu kadınlar (%86 olumsuz), Kürtçe dil seçeneği isteyenler (%80) ve 18 yaş altındakiler bu grupta.
-3. **Yıldızlar her zaman metinle örtüşmüyor.** BERTurk modelinin "en emin olduğu" 20 hatayı elle incelediğimde 9'unda aslında modelin haklı olduğunu gördüm; kullanıcı şikâyet yazıp 5 yıldız vermişti (ör. "Sms gelmiyor" → ★★★★★). Bu kullanıcılar uygulamanın amacını destekliyor ama onu çalıştıramıyor.
+3. **Yıldızlar her zaman metinle örtüşmüyor.** BERTurk modelinin "en emin olduğu" 20 hata incelendiğinde 9'unda aslında modelin haklı olduğu görüldü; kullanıcı şikâyet yazıp 5 yıldız vermişti (ör. "Sms gelmiyor" → ★★★★★). Bu kullanıcılar uygulamanın amacını destekliyor ama onu çalıştıramıyor.
 
 ## İş sorusu
 > KADES kullanıcılarını yardım çağrısı yapmaktan alıkoyan teknik ve deneyimsel engeller neler ve bu engeller zaman içinde nasıl değişti?
@@ -54,7 +54,7 @@ flowchart LR
 - LDA taban çizgisi olarak kullanıldı.
 - Ana model BERTopic: çok dilli embedding, UMAP, HDBSCAN ve KeyBERTInspired temsilleri.
 - 20 konu bulundu; aykırı (−1) oranı %5,8.
-- Konular Claude (LLM) ile insanın anlayacağı adlarla etiketlendi ve temsilî yorumlarla elle kontrol edildi.
+- Konular Claude (LLM) ile insanın anlayacağı adlarla etiketlendi ve temsilî yorumlarla karşılaştırılarak kontrol edildi.
 - Ayrıca mDeBERTa zero-shot sınıflandırma ile karşılaştırıldı.
 
 ## Sonuçlar
