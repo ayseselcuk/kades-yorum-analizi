@@ -139,3 +139,8 @@ Python · pandas · scikit-learn · Hugging Face Transformers (BERTurk: `dbmdz/b
 
 ---
 *Veri Madenciliği dersi, metin madenciliği uygulaması.*
+
+## 📜 Lisans
+- **Kod:** MIT (bkz. `LICENSE`)
+- **Sonuç tabloları ve grafikler:** CC BY 4.0
+- **Yorum verisi:** Bu repoda paylaşılmamıştır. Yorumlar Google Play kullanıcılarına aittir ve hassas içerik barındırabilir.
